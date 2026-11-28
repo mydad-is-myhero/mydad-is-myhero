@@ -28,7 +28,7 @@
 
 <details>
   <summary>
-    <span>$\text{\color{#B2AC8B}A\color{#B1AC8F}w\color{#B0AC97}a\color{#AEACA3}r\color{#ACADAE}d\color{#ACADB7}s!}$</span>
+    <span>$\text{\color{#B2AC8B}ᗩ\color{#B1AC8F}ω\color{#B0AC97}α\color{#AEACA3}r\color{#ACADAE}∂\color{#ACADB7}ѕ!}$</span>
   </summary>
   <br>   
 
