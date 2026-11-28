@@ -33,19 +33,19 @@
   <br>   
 
 
-<a href="https://github.com/pt-menu">@pt-menu</a> - ᗰαngσ Տмσσтнιє !
+<a href="https://github.com/pt-menu">@ρт-мєnυ</a> - ᗰαngσ Տмσσтнιє !
 
-<a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> - Տнιnιcнι !
+<a href="https://github.com/pt-hall-of-media">@ρт-нαℓℓ-σƒ-мє∂ια</a> - Տнιnιcнι !
 
-<a href="https://github.com/pt-medals">@pt-medals</a> - ᘜαrσυ !
+<a href="https://github.com/pt-medals">@ρт-мє∂αℓѕ</a> - ᘜαrσυ !
     
-<a href="https://github.com/cosplaytown">@cosplaytown</a> - ᘜαrσυ ! *(αgαιn σмg)*
+<a href="https://github.com/cosplaytown">@cσѕρℓαутσωn</a> - ᘜαrσυ ! *(αgαιn σмg)*
     
-<a href="https://github.com/pt-friendships">@pt-friendships</a> - Oмg ιℓуѕм ℓє мσѕqυιтσ ♡
+<a href="https://github.com/pt-friendships">@ρт-ƒrιєn∂ѕнιρѕ</a> - Oмg ιℓуѕм ℓє мσѕqυιтσ ♡
   
-<a href="https://github.com/loverstown">@loverstown</a> - ᗷαтαrσυ ! *(ρℓαтσηιc ιn тнιѕ cαѕє σк...)*
+<a href="https://github.com/loverstown">@ℓσνєrѕтσωn</a> - ᗷαтαrσυ ! *(ρℓαтσηιc ιn тнιѕ cαѕє σк...)*
 
-<a href="https://github.com/pt-everypony">@pt-everypony</a> - ᗷαтαrσυ ᗩᑎᗪ Tαкαвα !
+<a href="https://github.com/pt-everypony">@ρт-єνєrуρσnу</a> - ᗷαтαrσυ ᗩᑎᗪ Tαкαвα !
 
   <br> <br>
 </details>
