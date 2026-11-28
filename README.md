@@ -33,19 +33,19 @@
   <br>   
 
 
-<a href="https://github.com/pt-menu">@pt-menu</a> - Mango Smoothie !
+<a href="https://github.com/pt-menu">@pt-menu</a> - ᗰαngσ Տмσσтнιє !
 
-<a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> - Shinichi !
+<a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> - Տнιnιcнι !
 
-<a href="https://github.com/pt-medals">@pt-medals</a> - Garou !
+<a href="https://github.com/pt-medals">@pt-medals</a> - ᘜαrσυ !
     
-<a href="https://github.com/cosplaytown">@cosplaytown</a> - Garou ! *(again omg)*
+<a href="https://github.com/cosplaytown">@cosplaytown</a> - ᘜαrσυ ! *(αgαιn σмg)*
     
-<a href="https://github.com/pt-friendships">@pt-friendships</a> - Omg ilysm le mosquito ♡
+<a href="https://github.com/pt-friendships">@pt-friendships</a> - Oмg ιℓуѕм ℓє мσѕqυιтσ ♡
   
-<a href="https://github.com/loverstown">@loverstown</a> - Batarou ! *(platonic in this case ok...)*
+<a href="https://github.com/loverstown">@loverstown</a> - ᗷαтαrσυ ! *(ρℓαтσηιc ιn тнιѕ cαѕє σк...)*
 
-<a href="https://github.com/pt-everypony">@pt-everypony</a> - Batarou AND Takaba !
+<a href="https://github.com/pt-everypony">@pt-everypony</a> - ᗷαтαrσυ ᗩᑎᗪ Tαкαвα !
 
   <br> <br>
 </details>
