@@ -6,17 +6,17 @@
 [![Hits](https://hits.sh/github.com/mydad-is-myhero.svg?style=plastic&label=%E2%9C%B6%20Bullets&extraCount=1750&color=81889C&labelColor=acadb7)](https://hits.sh/github.com/mydad-is-myhero/)
 
 
-<span>${\text{\color{#B2AC8B}‟ And \color{#B1AC8F}sugar, \color{#B0AC97}we're \color{#AEACA3}going \color{#ACADAE}down \color{#acadb7}swinging! ‟}}$</span>
+<span>${\text{\color{#B2AC8B}‟ ᗩn∂ \color{#B1AC8F}ѕυgαr, \color{#B0AC97}ωє'rє \color{#AEACA3}gσιng \color{#ACADAE}∂σωn \color{#acadb7}ѕωιngιng! ‟}}$</span>
 
 
 
 ![1000038163](https://github.com/user-attachments/assets/f340cb58-e369-4490-86f4-05200dd38310)
 
-<a href="https://y0urm0thar.carrd.co">carrd</a> ${\text{\color{#B2AC8B}✶}}$
-<a href="https://pronouns.cc/@Y0URM0THAR">prns</a> ${\text{\color{#AEAC9F}✶}}$
-<a href="https://lenny-summers.straw.page">strwp</a> ${\text{\color{#ACACAE}✶}}$
-<a href="https://y0urm0thar.atabook.org">ata</a> ${\text{\color{#ACADB7}✶}}$
-<a href="https://passportdex.com/y0urm0thar">dex</a>
+<a href="https://y0urm0thar.carrd.co">cαrr∂</a> ${\text{\color{#B2AC8B}✶}}$
+<a href="https://pronouns.cc/@Y0URM0THAR">ρrnѕ</a> ${\text{\color{#AEAC9F}✶}}$
+<a href="https://lenny-summers.straw.page">ѕтrωρ</a> ${\text{\color{#ACACAE}✶}}$
+<a href="https://y0urm0thar.atabook.org">αтα</a> ${\text{\color{#ACADB7}✶}}$
+<a href="https://passportdex.com/y0urm0thar">∂єx</a>
 
 
 
