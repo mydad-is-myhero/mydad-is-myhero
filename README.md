@@ -20,7 +20,7 @@ grr ρrσƒιℓє ιѕ α ωιρ ƒσr ησω
 
 <details>
   <summary>
-    <span>$\text{\color{#B2AC8B}ᗩ\color{#B1AC8F}ω\color{#B0AC97}α\color{#AEACA3}r\color{#ACADAE}∂\color{#ACADB7}ѕ!}$</span>
+    <span>$\text{\color{#FFFFFF}ᗩ\color{#FFFFFF}ω\color{#FFFFFF}α\color{#FFFFFF}r\color{#FFFFFF}∂\color{#FFFFFF}ѕ!}$</span>
   </summary>
   <br>   
 
