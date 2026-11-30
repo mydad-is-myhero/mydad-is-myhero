@@ -2,7 +2,7 @@
 
 [![Hits](https://hits.sh/github.com/mydad-is-myhero.svg?style=plastic&label=Horses%20%E2%99%A5%EF%B8%8E&extraCount=2467&color=aaa99f&labelColor=d4d4c7)](https://hits.sh/github.com/mydad-is-myhero/)
 
-<span>${\text{\color{#FFFFFF} Oн,\color{#FFFFFF} му\color{#FFFFFF} ℓιттℓє \color{#FFFFFF} ѕσℓ∂ιєr \color{#FFFFFF} вσу.}}$ <br>
+<span>${\text{\color{#D4D4C7} Oн,\color{#D0D0C3} му\color{#BCBBB0} ℓιттℓє \color{#ABABA0} ѕσℓ∂ιєr \color{#AAA99F} вσу.}}$ <br>
 
 
 <a href="https://www.tumblr.com/madscientistreaction/774051981651247105/fish-emoji?source=share" target="_blank">
