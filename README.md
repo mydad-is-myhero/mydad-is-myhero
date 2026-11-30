@@ -23,7 +23,7 @@
 
 <details>
   <summary>
-    <span>$\text{\color{#FFFFFF}ᗩ\color{#FFFFFF}ω\color{#FFFFFF}α\color{#FFFFFF}r\color{#FFFFFF}∂\color{#FFFFFF}ѕ!}$</span>
+    <span>$\text{\color{#D4D4C7}ᗩ\color{#D2D2C5}ω\color{#CBCBBE}α\color{#BCBBB0}r\color{#AFAEA4}∂\color{#AAA99F}ѕ!}$</span>
   </summary>
   <br>   
 
