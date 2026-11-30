@@ -1,7 +1,6 @@
 <div align="center">
 
-[![Hits](https://hits.sh/github.com/mydad-is-myhero.svg?style=plastic&label=%E2%9C%B6%20Bullets&extraCount=1750&color=81889C&labelColor=acadb7)](https://hits.sh/github.com/mydad-is-myhero/)
-
+[![Hits](https://hits.sh/github.com/mydad-is-myhero.svg?style=plastic&label=Horses%20%E2%99%A5%EF%B8%8E&extraCount=2467&color=aaa99f&labelColor=d4d4c7)](https://hits.sh/github.com/mydad-is-myhero/)
 
 Oн, му ℓιттℓє ѕσℓ∂ιєr вσу.
 
