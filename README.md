@@ -4,11 +4,13 @@
 
 <span>${\text{\color{#AAA99E} Oн,\color{#ADACA2} му\color{#BCBCB0} ℓιттℓє \color{#CDCDC0} ѕσℓ∂ιєr \color{#D4D4C6} вσу.}}$ <br>
 
+<img src="https://github.com/user-attachments/assets/b4a501d9-3459-4d29-8433-2f61687d9f17" alt="divider" width="65%" style="max-width: 500px; height: auto;" />
 
 <a href="https://www.tumblr.com/madscientistreaction/774051981651247105/fish-emoji?source=share" target="_blank">
   <img src="https://github.com/user-attachments/assets/16b67b73-f9ac-47b5-b602-e96440f29b90" alt="Kieran aw" width="50%" style="max-width: 500px; height: auto;" />
 </a>
 
+<img src="https://github.com/user-attachments/assets/b4a501d9-3459-4d29-8433-2f61687d9f17" alt="divider" width="65%" style="max-width: 500px; height: auto;" />
 
 <a href="https://y0urm0thar.carrd.co">cαrr∂</a> ${\text{\color{#D4D4C6}✶}}$
 <a href="https://pronouns.cc/@Y0URM0THAR">ρrnѕ</a> ${\text{\color{#C8C8BB}✶}}$
