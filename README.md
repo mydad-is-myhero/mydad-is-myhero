@@ -6,7 +6,9 @@
 grr ρrσƒιℓє ιѕ α ωιρ ƒσr ησω 
 
 
-<img width="735" height="815" alt="1000004793" src="https://github.com/user-attachments/assets/a6d4ea27-7249-43be-904d-38c63f9e38b9" />
+<a href="https://tumblr.com" target="_blank">
+  <img src="https://github.com/user-attachments/assets/3312cf34-787c-4f87-9b60-57ec6cb1b7c1" alt="Kieran aw" width="50%" style="max-width: 500px; height: auto;" />
+</a>
 
 
 <a href="https://y0urm0thar.carrd.co">cαrr∂</a> ${\text{\color{#FFFFFF}✶}}$
