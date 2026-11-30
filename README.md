@@ -6,6 +6,8 @@
 grr ρrσƒιℓє ιѕ α ωιρ ƒσr ησω 
 
 
+<img width="735" height="815" alt="1000004793" src="https://github.com/user-attachments/assets/a6d4ea27-7249-43be-904d-38c63f9e38b9" />
+
 
 <a href="https://y0urm0thar.carrd.co">cαrr∂</a> ${\text{\color{#FFFFFF}✶}}$
 <a href="https://pronouns.cc/@Y0URM0THAR">ρrnѕ</a> ${\text{\color{#FFFFFF}✶}}$
