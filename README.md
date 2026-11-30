@@ -3,7 +3,7 @@
 [![Hits](https://hits.sh/github.com/mydad-is-myhero.svg?style=plastic&label=%E2%9C%B6%20Bullets&extraCount=1750&color=81889C&labelColor=acadb7)](https://hits.sh/github.com/mydad-is-myhero/)
 
 
-grr ρrσƒιℓє ιѕ α ωιρ ƒσr ησω 
+Oн, му ℓιттℓє ѕσℓ∂ιєr вσу.
 
 
 <a href="https://www.tumblr.com/madscientistreaction/774051981651247105/fish-emoji?source=share" target="_blank">
