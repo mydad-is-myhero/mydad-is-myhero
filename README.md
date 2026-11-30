@@ -25,7 +25,7 @@
 
 <details>
   <summary>
-    <span>$\text{\color{#D4D4C7}ᗩ\color{#D2D2C5}ω\color{#CBCBBE}α\color{#BCBBB0}r\color{#AFAEA4}∂\color{#AAA99F}ѕ!}$</span>
+    <span>$\text{\color{#AAA99F}ᗩ\color{#AFAEA4}ω\color{#BCBBB0}α\color{#CBCBBE}r\color{#D2D2C5}∂\color{#D4D4C7}ѕ!}$</span>
   </summary>
   <br>   
 
