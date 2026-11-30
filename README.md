@@ -2,7 +2,7 @@
 
 [![Hits](https://hits.sh/github.com/mydad-is-myhero.svg?style=plastic&label=Horses%20%E2%99%A5%EF%B8%8E&extraCount=2467&color=aaa99f&labelColor=d4d4c7)](https://hits.sh/github.com/mydad-is-myhero/)
 
-<span>${\text{\color{#D4D4C7} Oн,\color{#D0D0C3} му\color{#BCBBB0} ℓιттℓє \color{#ABABA0} ѕσℓ∂ιєr \color{#AAA99F} вσу.}}$ <br>
+<span>${\text{\color{#AAA99E} Oн,\color{#ADACA2} му\color{#BCBCB0} ℓιттℓє \color{#CDCDC0} ѕσℓ∂ιєr \color{#D4D4C6} вσу.}}$ <br>
 
 
 <a href="https://www.tumblr.com/madscientistreaction/774051981651247105/fish-emoji?source=share" target="_blank">
@@ -10,10 +10,10 @@
 </a>
 
 
-<a href="https://y0urm0thar.carrd.co">cαrr∂</a> ${\text{\color{#FFFFFF}✶}}$
-<a href="https://pronouns.cc/@Y0URM0THAR">ρrnѕ</a> ${\text{\color{#FFFFFF}✶}}$
-<a href="https://lenny-summers.straw.page">ѕтrωρ</a> ${\text{\color{#FFFFFF}✶}}$
-<a href="https://y0urm0thar.atabook.org">αтα</a> ${\text{\color{#FFFFFF}✶}}$
+<a href="https://y0urm0thar.carrd.co">cαrr∂</a> ${\text{\color{#D4D4C6}✶}}$
+<a href="https://pronouns.cc/@Y0URM0THAR">ρrnѕ</a> ${\text{\color{#C8C8BB}✶}}$
+<a href="https://lenny-summers.straw.page">ѕтrωρ</a> ${\text{\color{#B0B0A5}✶}}$
+<a href="https://y0urm0thar.atabook.org">αтα</a> ${\text{\color{#AAA99E}✶}}$
 <a href="https://passportdex.com/y0urm0thar">∂єx</a>
 
 
