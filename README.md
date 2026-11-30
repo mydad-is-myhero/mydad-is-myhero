@@ -6,8 +6,8 @@
 grr ρrσƒιℓє ιѕ α ωιρ ƒσr ησω 
 
 
-<a href="https://tumblr.com" target="_blank">
-  <img src="https://github.com/user-attachments/assets/3312cf34-787c-4f87-9b60-57ec6cb1b7c1" alt="Kieran aw" width="50%" style="max-width: 500px; height: auto;" />
+<a href="https://www.tumblr.com/madscientistreaction/774051981651247105/fish-emoji?source=share" target="_blank">
+  <img src="https://github.com/user-attachments/assets/16b67b73-f9ac-47b5-b602-e96440f29b90" alt="Kieran aw" width="50%" style="max-width: 500px; height: auto;" />
 </a>
 
 
