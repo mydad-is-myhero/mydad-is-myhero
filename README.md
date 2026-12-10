@@ -8,7 +8,7 @@
 
 
 
-<span>${\text{\color{#AAA99E} Flynn / FinnㅤωㅤMaddie / Mimix }}$ <br>
+<span>${\text{\color{#AAA99E} FlynnㅤouㅤMimix !}}$ <br>
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
 
 <span>${\text{\color{#AAA99E} freely intㅤ/ㅤcuddleㅤ/ㅤhug e}}$ <br>
