@@ -12,7 +12,7 @@
 <span>${\text{\color{#AAA99E} info / info /info e}}$ <br>
 <span>${\text{\color{#AAA99E} ꒰ e ✩ prn • prn }}$
 
-<span>${\text{\color{#AAA99E} 𓏼 ❝ txt txt txt ─── ♯ ✧}}$
+<span>${\text{\color{#AAA99E} 𓏼ㅤㅤ❝ txt txt txt ─── ♯ ✧}}$
 
 
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
