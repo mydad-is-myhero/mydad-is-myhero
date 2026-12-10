@@ -19,7 +19,9 @@
 
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
 
-LINK <span>${\text{\color{#AAA99E} | }}$ LINK 
+LINK <span>${\text{\color{#AAA99E} | }}$ LINK
+<span>${\text{\color{#AAA99E} | }}$ LINK <span>${\text{\color{#AAA99E} | }}$ LINK
+<span>${\text{\color{#AAA99E} | }}$ LINK <span>${\text{\color{#AAA99E} | }}$ LINK 
 
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
 
