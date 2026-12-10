@@ -30,19 +30,19 @@ LINK <span>${\text{\color{#AAA99E} | }}$ LINK
   <br>   
 
 
-<a href="https://github.com/pt-menu">@ρт-мєnυ</a> - ᗰαngσ Տмσσтнιє !
+<a href="https://github.com/pt-menu">@pt-menu</a> - Mango Smoothie !
 
-<a href="https://github.com/pt-hall-of-media">@ρт-нαℓℓ-σƒ-мє∂ια</a> - Տнιnιcнι !
+<a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> - Shinichi !
 
-<a href="https://github.com/pt-medals">@ρт-мє∂αℓѕ</a> - ᘜαrσυ !
+<a href="https://github.com/pt-medals">@pt-medals</a> - Garou !
     
-<a href="https://github.com/cosplaytown">@cσѕρℓαутσωn</a> - ᘜαrσυ ! *(αgαιn σмg)*
+<a href="https://github.com/cosplaytown">@cosplaytown</a> - Garou ! *(again omg)*
     
-<a href="https://github.com/pt-friendships">@ρт-ƒrιєn∂ѕнιρѕ</a> - Oмg ιℓуѕм ℓє мσѕqυιтσ ♡
+<a href="https://github.com/pt-friendships">@pt-friendships</a> - Omg ilysm wifebun!! ♡
   
-<a href="https://github.com/loverstown">@ℓσνєrѕтσωn</a> - ᗷαтαrσυ ! *(ρℓαтσηιc ιn тнιѕ cαѕє σк...)*
+<a href="https://github.com/loverstown">@loverstown</a> - Batarou !
 
-<a href="https://github.com/pt-everypony">@ρт-єνєrуρσnу</a> - ᗷαтαrσυ ᗩᑎᗪ Tαкαвα !
+<a href="https://github.com/pt-everypony">@pt-everypony</a> - Batarou AND Takaba !
 
   <br> <br>
 </details>
