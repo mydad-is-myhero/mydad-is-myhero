@@ -20,3 +20,29 @@
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
 
 LINK <span>${\text{\color{#AAA99E} | }}$ LINK 
+
+<span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
+
+<details>
+  <summary>
+    <span>$\text{\color{#AAA99F} Awards }$</span>
+  </summary>
+  <br>   
+
+
+<a href="https://github.com/pt-menu">@ρт-мєnυ</a> - ᗰαngσ Տмσσтнιє !
+
+<a href="https://github.com/pt-hall-of-media">@ρт-нαℓℓ-σƒ-мє∂ια</a> - Տнιnιcнι !
+
+<a href="https://github.com/pt-medals">@ρт-мє∂αℓѕ</a> - ᘜαrσυ !
+    
+<a href="https://github.com/cosplaytown">@cσѕρℓαутσωn</a> - ᘜαrσυ ! *(αgαιn σмg)*
+    
+<a href="https://github.com/pt-friendships">@ρт-ƒrιєn∂ѕнιρѕ</a> - Oмg ιℓуѕм ℓє мσѕqυιтσ ♡
+  
+<a href="https://github.com/loverstown">@ℓσνєrѕтσωn</a> - ᗷαтαrσυ ! *(ρℓαтσηιc ιn тнιѕ cαѕє σк...)*
+
+<a href="https://github.com/pt-everypony">@ρт-єνєrуρσnу</a> - ᗷαтαrσυ ᗩᑎᗪ Tαкαвα !
+
+  <br> <br>
+</details>
