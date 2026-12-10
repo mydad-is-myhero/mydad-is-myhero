@@ -6,7 +6,7 @@
 <span>${\text{\color{#AAA99E} It's just the way we're wired.}}$ <br>
 
 
-<span>${\text{\color{#AAA99E} Name / Name 2 ω Name / 2}}$ <br>
+<span>${\text{\color{#AAA99E} Name / Name 2ㅤωㅤName / Name 2}}$ <br>
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
 
 <span>${\text{\color{#AAA99E} info / info /info e}}$ <br>
