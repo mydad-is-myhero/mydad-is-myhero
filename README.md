@@ -1,5 +1,8 @@
 <div align="center">
 
+[![Hits](https://hits.sh/github.com/mydad-is-myhero.svg?style=plastic&label=rooms&extraCount=3352&color=6d463a&labelColor=7a6962)](https://hits.sh/github.com/mydad-is-myhero/)
+
+
 <span>${\text{\color{#6d463a} She says we don't need to change.}}$ <br>
 <img src="https://github.com/user-attachments/assets/80a1c063-16f8-47ad-afee-c767ef0e5388" alt="banner" width="75%" style="max-width: 500px; height: auto;" />
 
