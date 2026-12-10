@@ -11,10 +11,10 @@
 <span>${\text{\color{#AAA99E} FlynnㅤouㅤMimix !}}$ <br>
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
 
-<span>${\text{\color{#AAA99E} freely intㅤ/ㅤcuddleㅤ/ㅤhug e}}$ <br>
+<span>${\text{\color{#AAA99E} freely intㅤ/ㅤcuddleㅤ/ㅤhugㅤㅤ♡}}$ <br>
 <span>${\text{\color{#AAA99E} ꒰ㅤmascㅤ✩ㅤheㅤ•ㅤhim }}$
 
-<span>${\text{\color{#AAA99E} 𓏼ㅤ❝ I'm the ruler of everything, in the end. ─── ♯ ✧}}$
+<span>${\text{\color{#AAA99E} 𓏼ㅤㅤ❝ㅤI'm the ruler of everything, in the end.ㅤ─── ♯ ✧}}$
 
 
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
