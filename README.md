@@ -9,10 +9,10 @@
 <span>${\text{\color{#AAA99E} Name / Name 2ㅤωㅤName / Name 2}}$ <br>
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
 
-<span>${\text{\color{#AAA99E} info / info /info e}}$ <br>
-<span>${\text{\color{#AAA99E} ꒰ e ✩ prn • prn }}$
+<span>${\text{\color{#AAA99E} infoㅤ/ㅤinfoㅤ/ㅤinfo e}}$ <br>
+<span>${\text{\color{#AAA99E} ꒰ㅤeㅤ✩ㅤprnㅤ•ㅤprn }}$
 
-<span>${\text{\color{#AAA99E} 𓏼ㅤㅤ❝ txt txt txt ─── ♯ ✧}}$
+<span>${\text{\color{#AAA99E} 𓏼ㅤ❝ txt txt txt ─── ♯ ✧}}$
 
 
 <span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
