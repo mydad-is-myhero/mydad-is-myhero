@@ -23,7 +23,7 @@
 <span>${\text{\color{#6d463a} ───────────────────}}$ <br>
 
 LINK <span>${\text{\color{#6d463a} | }}$ LINK
-<span>${\text{\color{#6d463a} | }}$ LINK <span>${\text{\color{#6d463a} | }}$ LINK
+<span>${\text{\color{#6d463a} | }}$ <a href="https://google.com">LINK</a> <span>${\text{\color{#6d463a} | }}$ LINK
 <span>${\text{\color{#6d463a} | }}$ LINK <span>${\text{\color{#6d463a} | }}$ LINK 
 
 <span>${\text{\color{#6d463a} ───────────────────}}$ <br>
