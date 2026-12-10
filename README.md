@@ -1,33 +1,33 @@
 <div align="center">
 
-<span>${\text{\color{#AAA99E} She says we don't need to change.}}$ <br>
+<span>${\text{\color{#6d463a} She says we don't need to change.}}$ <br>
 <img src="https://github.com/user-attachments/assets/80a1c063-16f8-47ad-afee-c767ef0e5388" alt="banner" width="75%" style="max-width: 500px; height: auto;" />
 
-<span>${\text{\color{#AAA99E} It's just the way we're wired.}}$ <br>
+<span>${\text{\color{#6d463a} It's just the way we're wired.}}$ <br>
 
 
 
 
-<span>${\text{\color{#AAA99E} FlynnㅤouㅤMimix !}}$ <br>
-<span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
+<span>${\text{\color{#6d463a} FlynnㅤouㅤMimix !}}$ <br>
+<span>${\text{\color{#6d463a} ───────────────────}}$ <br>
 
-<span>${\text{\color{#AAA99E} freely intㅤ/ㅤcuddleㅤ/ㅤhugㅤㅤ♡}}$ <br>
-<span>${\text{\color{#AAA99E} ꒰ㅤmascㅤ✩ㅤheㅤ•ㅤhim }}$
+<span>${\text{\color{#6d463a} freely intㅤ/ㅤcuddleㅤ/ㅤhugㅤㅤ♡}}$ <br>
+<span>${\text{\color{#6d463a} ꒰ㅤmascㅤ✩ㅤheㅤ•ㅤhim }}$
 
-<span>${\text{\color{#AAA99E} 𓏼ㅤㅤ❝ㅤI'm the ruler of everything, in the end.ㅤ─── ♯ ✧}}$
+<span>${\text{\color{#6d463a} 𓏼ㅤㅤ❝ㅤI'm the ruler of everything, in the end.ㅤ─── ♯ ✧}}$
 
 
-<span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
+<span>${\text{\color{#6d463a} ───────────────────}}$ <br>
 
-LINK <span>${\text{\color{#AAA99E} | }}$ LINK
-<span>${\text{\color{#AAA99E} | }}$ LINK <span>${\text{\color{#AAA99E} | }}$ LINK
-<span>${\text{\color{#AAA99E} | }}$ LINK <span>${\text{\color{#AAA99E} | }}$ LINK 
+LINK <span>${\text{\color{#6d463a} | }}$ LINK
+<span>${\text{\color{#6d463a} | }}$ LINK <span>${\text{\color{#6d463a} | }}$ LINK
+<span>${\text{\color{#6d463a} | }}$ LINK <span>${\text{\color{#6d463a} | }}$ LINK 
 
-<span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
+<span>${\text{\color{#6d463a} ───────────────────}}$ <br>
 
 <details>
   <summary>
-    <span>$\text{\color{#AAA99F} Awards }$</span>
+    <span>$\text{\color{#6d463a} Awards }$</span>
   </summary>
   <br>   
 
