@@ -4,3 +4,17 @@
 <img src="https://github.com/user-attachments/assets/80a1c063-16f8-47ad-afee-c767ef0e5388" alt="banner" width="75%" style="max-width: 500px; height: auto;" />
 
 <span>${\text{\color{#AAA99E} It's just the way we're wired.}}$ <br>
+
+
+<span>${\text{\color{#AAA99E} Name / Name 2 ω Name / 2}}$ <br>
+<span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
+
+<span>${\text{\color{#AAA99E} info / info /info e}}$ <br>
+<span>${\text{\color{#AAA99E} ꒰ e ✩ prn • prn }}$
+
+<span>${\text{\color{#AAA99E} 𓏼 ❝ txt txt txt ─── ♯ ✧}}$
+
+
+<span>${\text{\color{#AAA99E} ───────────────────}}$ <br>
+
+LINK <span>${\text{\color{#AAA99E} | }}$ LINK 
