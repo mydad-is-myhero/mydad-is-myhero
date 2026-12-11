@@ -22,9 +22,9 @@
 
 <span>${\text{\color{#6d463a} ───────────────────}}$ <br>
 
-<a href="https://google.com">LINK</a> <span>${\text{\color{#6d463a} | }}$ <a href="https://google.com">LINK</a>
-<span>${\text{\color{#6d463a} | }}$ <a href="https://google.com">LINK</a> <span>${\text{\color{#6d463a} | }}$ <a href="https://google.com">LINK</a>
-<span>${\text{\color{#6d463a} | }}$ <a href="https://google.com">LINK</a> <span>${\text{\color{#6d463a} | }}$ <a href="https://google.com">LINK</a> 
+<a href="https://y0urm0thar.atabook.org/">ATA</a> <span>${\text{\color{#6d463a} | }}$ <a href="https://y0urm0thar.carrd.co/">CARRD</a>
+<span>${\text{\color{#6d463a} | }}$ <a href="https://lenny-summers.straw.page">STRAWPAGE</a> <span>${\text{\color{#6d463a} | }}$ <a href="https://google.com">LINK</a>
+<span>${\text{\color{#6d463a} | }}$ <a href="https://colormytree.me/2026/01KCEKEMTXVGNVXF116SBD8HK0">TREE</a> <span>${\text{\color{#6d463a} | }}$ <a href="https://discord.gg/d9G3MUz4t">DISCORD</a> 
 
 <span>${\text{\color{#6d463a} ───────────────────}}$ <br>
 
