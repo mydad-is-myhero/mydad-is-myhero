@@ -11,7 +11,7 @@
 
 
 
-<span>${\text{\color{#6d463a} FlynnㅤouㅤMimix !}}$ <br>
+<span>${\text{\color{#6d463a} FlynnㅤᵒᵘㅤMimix !}}$ <br>
 <span>${\text{\color{#6d463a} ───────────────────}}$ <br>
 
 <span>${\text{\color{#6d463a} freely intㅤ/ㅤcuddleㅤ/ㅤhugㅤㅤ♡}}$ <br>
