@@ -3,21 +3,21 @@
 [![Hits](https://hits.sh/github.com/mydad-is-myhero.svg?style=plastic&label=rooms&extraCount=3352&color=6d463a&labelColor=7a6962)](https://hits.sh/github.com/mydad-is-myhero/)
 
 
-<span>${\text{\color{#6d463a} She says we don't need to change.}}$ <br>
+<span>${\text{\color{#6d463a} Sнє ѕαуѕ ωє ∂ση'т ηєє∂ тσ cнαηgє.}}$ <br>
 <img src="https://github.com/user-attachments/assets/80a1c063-16f8-47ad-afee-c767ef0e5388" alt="banner" width="75%" style="max-width: 500px; height: auto;" />
 
-<span>${\text{\color{#6d463a} It's just the way we're wired.}}$ <br>
+<span>${\text{\color{#6d463a} Iт'ѕ ʝυѕт тнє ωαу ωє'rє wired.}}$ <br>
 
 
 
 
-<span>${\text{\color{#6d463a} FlynnㅤᵒᵘㅤMimix !}}$ <br>
+<span>${\text{\color{#6d463a} FℓуηηㅤᵒᵘㅤMιмιχ !}}$ <br>
 <span>${\text{\color{#6d463a} ───────────────────}}$ <br>
 
-<span>${\text{\color{#6d463a} freely intㅤ/ㅤcuddleㅤ/ㅤhugㅤㅤ♡}}$ <br>
-<span>${\text{\color{#6d463a} ꒰ㅤmascㅤ✩ㅤheㅤ•ㅤhim }}$
+<span>${\text{\color{#6d463a} ƒrєєℓу ιηтㅤ/ㅤcυ∂∂ℓєㅤ/ㅤнυgㅤㅤ♡}}$ <br>
+<span>${\text{\color{#6d463a} ꒰ㅤмαѕcㅤ✩ㅤнєㅤ•ㅤнιм }}$
 
-<span>${\text{\color{#6d463a} 𓏼ㅤㅤ❝ㅤI'm the ruler of everything, in the end.ㅤ─── ♯ ✧}}$
+<span>${\text{\color{#6d463a} 𓏼ㅤㅤ❝ㅤI'м тнє rυℓєr σƒ єνєrутнιηg, ιη тнє єη∂.ㅤ─── ♯ ✧}}$
 
 
 <span>${\text{\color{#6d463a} ───────────────────}}$ <br>
@@ -30,7 +30,7 @@
 
 <details>
   <summary>
-    <span>$\text{\color{#6d463a} Awards }$</span>
+    <span>$\text{\color{#6d463a} Aωαr∂ѕ }$</span>
   </summary>
   <br>   
 
