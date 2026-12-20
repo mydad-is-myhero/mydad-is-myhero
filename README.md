@@ -5,13 +5,13 @@
 <img src="https://github.com/user-attachments/assets/a2fe3d98-7aa5-436f-b37a-8fe6b74f73b8" alt="image" width="75%" style="max-width: 500px; height: auto;" />
 
 ![1000041913](https://github.com/user-attachments/assets/af11b2c6-037f-4297-aa3f-2b6d37525a72)ㅤ
-**ƒℓуηη**ㅤσrㅤмιмιxㅤ⋆.˚໑
+**flynn**ㅤorㅤmimixㅤ⋆.˚໑
 
-нєㅤノㅤнιмㅤ
+heㅤノㅤhimㅤ
 ![1000041914](https://github.com/user-attachments/assets/d310abf8-1367-4511-bfdf-3184ce27b919)ㅤ
-мιησr
+minor
 
-gєη∂єrƒℓυι∂ㅤ𑣲ㅤєηg
+genderfluidㅤ𑣲ㅤeng
 
 <a href="https://y0urm0thar.atabook.org/">01</a>ㅤ
 <a href="https://mydad-is-myhero.straw.page">21</a>ㅤ
