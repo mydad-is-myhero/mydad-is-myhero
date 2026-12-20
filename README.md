@@ -14,5 +14,5 @@ minor
 genderfluidㅤ𑣲ㅤeng
 
 <a href="https://y0urm0thar.atabook.org/">01</a>ㅤ
-<a href="https://mydad-is-myhero.straw.page">21</a>ㅤ
+<a href="https://mydad-is-myhero.straw.page">02</a>ㅤ
 <a href="https://colormytree.me/2026/01KCEKEMTXVGNVXF116SBD8HK0">03</a>
