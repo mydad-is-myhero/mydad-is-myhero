@@ -5,11 +5,12 @@
 ![1000041913](https://github.com/user-attachments/assets/af11b2c6-037f-4297-aa3f-2b6d37525a72)
  **flynn** or mimix ⋆.˚໑
 
-he ノ him e minor
+he ノ him
+![1000041914](https://github.com/user-attachments/assets/d310abf8-1367-4511-bfdf-3184ce27b919)
+minor
 
 genderfluid 𑣲 eng
 
 <a href="https://y0urm0thar.atabook.org/">01</a>
 <a href="https://mydad-is-myhero.straw.page">21</a>
 <a href="https://colormytree.me/2026/01KCEKEMTXVGNVXF116SBD8HK0">03</a>
-
