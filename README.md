@@ -1,5 +1,7 @@
 <div align="center">
-  
+
+hits
+
 <img src="https://github.com/user-attachments/assets/a2fe3d98-7aa5-436f-b37a-8fe6b74f73b8" alt="image" width="75%" style="max-width: 500px; height: auto;" />
 
 ![1000041913](https://github.com/user-attachments/assets/af11b2c6-037f-4297-aa3f-2b6d37525a72)ㅤ
