@@ -18,4 +18,8 @@ transsexualㅤ𑣲ㅤeng
 <a href="https://github.com/wilted-roses">03</a>
 
 
-<img src="https://github.com/user-attachments/assets/52e1b00d-f140-4c88-8055-7074b58926c0" alt="pinky" width="75%" style="max-width: 500px; height: auto;" />
+<img src="https://github.com/user-attachments/assets/52e1b00d-f140-4c88-8055-7074b58926c0" alt="pinky" width="15%" style="max-width: 500px; height: auto;" />
+
+ask me about my yumeship !
+
+i yume with Pinky from Bully ^_^
