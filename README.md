@@ -16,3 +16,6 @@ transsexualㅤ𑣲ㅤeng
 <a href="https://y0urm0thar.atabook.org/">01</a>ㅤ
 <a href="https://mydad-is-myhero.straw.page">02</a>ㅤ
 <a href="https://github.com/wilted-roses">03</a>
+
+
+<img src="https://github.com/user-attachments/assets/52e1b00d-f140-4c88-8055-7074b58926c0" alt="pinky" width="75%" style="max-width: 500px; height: auto;" />
