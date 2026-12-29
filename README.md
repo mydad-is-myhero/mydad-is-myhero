@@ -11,7 +11,7 @@ heㅤノㅤhimㅤ
 ![1000041914](https://github.com/user-attachments/assets/d310abf8-1367-4511-bfdf-3184ce27b919)ㅤ
 minor
 
-genderfluidㅤ𑣲ㅤeng
+transsexualㅤ𑣲ㅤeng
 
 <a href="https://y0urm0thar.atabook.org/">01</a>ㅤ
 <a href="https://mydad-is-myhero.straw.page">02</a>ㅤ
