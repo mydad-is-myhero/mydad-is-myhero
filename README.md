@@ -20,6 +20,8 @@ transsexualㅤ𑣲ㅤeng
 
 <img src="https://github.com/user-attachments/assets/52e1b00d-f140-4c88-8055-7074b58926c0" alt="pinky" width="15%" style="max-width: 500px; height: auto;" />
 
-ask me about my yumeship !
+ask me about my yumeship on my
+<a href="https://y0urm0thar.atabook.org/">ata</a>
+!
 
 i yume with Pinky from Bully ^_^
