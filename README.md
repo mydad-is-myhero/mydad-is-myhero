@@ -14,7 +14,7 @@ minor
 transsexualㅤ𑣲ㅤeng
 
 <a href="https://y0urm0thar.atabook.org/">01</a>ㅤ
-<a href="https://mydad-is-myhero.straw.page">02</a>ㅤ
+<a href="https://pinky-loves-flynn.straw.page">02</a>ㅤ
 <a href="https://github.com/wilted-roses">03</a>
 
 
